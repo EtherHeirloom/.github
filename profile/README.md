@@ -25,7 +25,7 @@ It also runs as a **Safe App**, so a multisig or a company treasury can own the 
 | Sepolia testnet | [`0x2Db72e99E83005cA87CCd93F6FC1aa0C97a7Eb83`](https://sepolia.etherscan.io/address/0x2Db72e99E83005cA87CCd93F6FC1aa0C97a7Eb83) |
 
 - No owner or admin functions, no pause, no upgrade proxy. Fees are fixed in the contract.
-- Open source: [EtherHeirloom.sol](https://github.com/EtherHeirloom/EtherHeirloom.sol), with the Foundry test suite run on every change.
+- Public, verified source: [EtherHeirloom.sol](https://github.com/EtherHeirloom/EtherHeirloom.sol), with the Foundry test suite run on every change.
 - Not yet independently audited. Please review the code before relying on it, and report issues privately as described in the [security policy](https://github.com/EtherHeirloom/EtherHeirloom.sol/blob/main/SECURITY.md).
 
 ## Contact
